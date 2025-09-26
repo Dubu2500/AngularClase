@@ -1,0 +1,9 @@
+<h1>Lista de peliculas</h1>
+@if (!movies.length) {
+    <p>no har peliculas</p>
+}
+<p></p>
+@for (item of movies; track item) { 
+    <app-movie-item [movie]="item" (onSelected) = "handleMovieSlected($event)"></app-movie-item>
+}
+     
